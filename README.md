@@ -107,20 +107,7 @@ npm run dev
 
 ---
 
-## 📸 Screenshots
 
-Add screenshots here after deployment.
-
-Example:
-
-- Home Page
-- Upload Screen
-- Summary Page
-- Flashcards
-- Quiz
-- Podcast
-
----
 
 ## 🔮 Future Enhancements
 
